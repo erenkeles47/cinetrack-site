@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineTrack · Account deletion</title>
+<link rel="icon" href="../icon.png">
+<link rel="alternate" hreflang="tr" href="https://erenkeles47.github.io/cinetrack-site/tr/hesap-silme.html"><link rel="alternate" hreflang="en" href="https://erenkeles47.github.io/cinetrack-site/en/hesap-silme.html"><link rel="alternate" hreflang="de" href="https://erenkeles47.github.io/cinetrack-site/de/hesap-silme.html"><link rel="alternate" hreflang="fr" href="https://erenkeles47.github.io/cinetrack-site/fr/hesap-silme.html"><link rel="alternate" hreflang="es" href="https://erenkeles47.github.io/cinetrack-site/es/hesap-silme.html"><link rel="alternate" hreflang="pt" href="https://erenkeles47.github.io/cinetrack-site/pt/hesap-silme.html"><link rel="alternate" hreflang="ru" href="https://erenkeles47.github.io/cinetrack-site/ru/hesap-silme.html"><link rel="alternate" hreflang="ar" href="https://erenkeles47.github.io/cinetrack-site/ar/hesap-silme.html"><link rel="alternate" hreflang="x-default" href="https://erenkeles47.github.io/cinetrack-site/hesap-silme.html">
+
+<style>
+:root{color-scheme:light dark;--bg:#0b0f19;--fg:#e5e7eb;--muted:#9ca3af;--accent:#f59e0b;--card:#141a2a;--line:#273049}
+@media (prefers-color-scheme: light){:root{--bg:#f8fafc;--fg:#111827;--muted:#4b5563;--card:#ffffff;--line:#e5e7eb}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{width:52px;height:52px;border-radius:13px}
+h1{font-size:1.6rem;margin:0;flex:1}h2{margin-top:1.6rem;border-bottom:2px solid var(--accent);padding-bottom:4px}
+h3{margin:1.4rem 0 .3rem}.muted{color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+nav{margin:14px 0 4px;display:flex;gap:18px;flex-wrap:wrap}nav a[aria-current]{font-weight:700;text-decoration:none}
+label{display:flex;align-items:center;gap:8px}
+select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:inherit}
+.card{background:var(--card);border-radius:14px;padding:16px 20px;margin:14px 0}
+ol li{margin:6px 0}footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body><main>
+<header><img src="../icon.png" alt=""><h1>CineTrack</h1>
+<label><span class="muted">Language</span>
+<select aria-label="Language" onchange="try{localStorage.setItem('ct-lang','1')}catch(e){};location.href=this.value"><option value="../tr/hesap-silme.html">Türkçe</option><option value="../en/hesap-silme.html" selected>English</option><option value="../de/hesap-silme.html">Deutsch</option><option value="../fr/hesap-silme.html">Français</option><option value="../es/hesap-silme.html">Español</option><option value="../pt/hesap-silme.html">Português</option><option value="../ru/hesap-silme.html">Русский</option><option value="../ar/hesap-silme.html">العربية</option></select></label>
+</header>
+<nav><a href="index.html">Privacy Policy</a><a href="hesap-silme.html" aria-current="page">Account deletion</a></nav>
+<h2>Deleting your account and data</h2>
+<p>A CineTrack account is optional. You can delete your account and all data linked to it in two ways:</p>
+<div class="card"><strong>1. In the app (immediate)</strong><ol><li>Open CineTrack and sign in.</li><li>Tap <strong>Settings → Delete account</strong>.</li><li>Enter your password (not needed for Google / Apple sign-in) and confirm.</li></ol></div>
+<div class="card"><strong>2. By email</strong><p>If you cannot access the app, email <a href="mailto:app.erenkeles@gmail.com?subject=CineTrack%20account%20deletion">app.erenkeles@gmail.com</a> from the address registered to your account with the subject "CineTrack account deletion". Requests are processed within 30 days after verifying your identity.</p></div>
+<h3>What is deleted</h3><p>Your account details (email, display name, password hash, Google / Apple link), sessions, cloud library (favorites, watchlist, watched), episode progress and notification tokens are permanently deleted.</p>
+<h3>What is kept</h3><p>Anonymous request logs unlinked from the account (random device ID, requested page, response time) are kept for up to 90 days for performance analysis and then deleted automatically. Local data on your device is removed when you uninstall the app.</p>
+<footer>This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
+</main></body></html>

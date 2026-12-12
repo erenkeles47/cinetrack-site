@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CineTrack · Удаление аккаунта</title>
+<link rel="icon" href="../icon.png">
+<link rel="alternate" hreflang="tr" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/tr/hesap-silme.html"><link rel="alternate" hreflang="en" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/en/hesap-silme.html"><link rel="alternate" hreflang="de" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/de/hesap-silme.html"><link rel="alternate" hreflang="fr" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/fr/hesap-silme.html"><link rel="alternate" hreflang="es" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/es/hesap-silme.html"><link rel="alternate" hreflang="pt" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/pt/hesap-silme.html"><link rel="alternate" hreflang="ru" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/ru/hesap-silme.html"><link rel="alternate" hreflang="ar" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/ar/hesap-silme.html"><link rel="alternate" hreflang="x-default" href="https://erenkeles47.github.io/cinetrack-site/cinetrack/hesap-silme.html">
+
+<style>
+:root{color-scheme:light dark;--bg:#0b0f19;--fg:#e5e7eb;--muted:#9ca3af;--accent:#f59e0b;--card:#141a2a;--line:#273049}
+@media (prefers-color-scheme: light){:root{--bg:#f8fafc;--fg:#111827;--muted:#4b5563;--card:#ffffff;--line:#e5e7eb}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header img{width:52px;height:52px;border-radius:13px}
+h1{font-size:1.6rem;margin:0;flex:1}h2{margin-top:1.6rem;border-bottom:2px solid var(--accent);padding-bottom:4px}
+h3{margin:1.4rem 0 .3rem}.muted{color:var(--muted);font-size:.9rem}a{color:var(--accent)}
+nav{margin:14px 0 4px;display:flex;gap:18px;flex-wrap:wrap}nav a[aria-current]{font-weight:700;text-decoration:none}
+label{display:flex;align-items:center;gap:8px}
+select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font:inherit}
+.card{background:var(--card);border-radius:14px;padding:16px 20px;margin:14px 0}
+ol li{margin:6px 0}footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body><main>
+<header><img src="../icon.png" alt=""><h1>CineTrack</h1>
+<label><span class="muted">Язык</span>
+<select aria-label="Язык" onchange="try{localStorage.setItem('ct-lang','1')}catch(e){};location.href=this.value"><option value="../tr/hesap-silme.html">Türkçe</option><option value="../en/hesap-silme.html">English</option><option value="../de/hesap-silme.html">Deutsch</option><option value="../fr/hesap-silme.html">Français</option><option value="../es/hesap-silme.html">Español</option><option value="../pt/hesap-silme.html">Português</option><option value="../ru/hesap-silme.html" selected>Русский</option><option value="../ar/hesap-silme.html">العربية</option></select></label>
+</header>
+<nav><a href="index.html">Политика конфиденциальности</a><a href="hesap-silme.html" aria-current="page">Удаление аккаунта</a></nav>
+<h2>Удаление аккаунта и данных</h2>
+<p>Аккаунт CineTrack необязателен. Удалить аккаунт и все связанные с ним данные можно двумя способами:</p>
+<div class="card"><strong>1. В приложении (сразу)</strong><ol><li>Откройте CineTrack и войдите в аккаунт.</li><li>Нажмите <strong>Настройки → Удалить аккаунт</strong>.</li><li>Введите пароль (при входе через Google / Apple не требуется) и подтвердите.</li></ol></div>
+<div class="card"><strong>2. По электронной почте</strong><p>Если у вас нет доступа к приложению, отправьте с адреса, привязанного к аккаунту, письмо с темой «Удаление аккаунта CineTrack» на <a href="mailto:app.erenkeles@gmail.com?subject=Удаление%20аккаунта%20CineTrack">app.erenkeles@gmail.com</a>. Запросы обрабатываются в течение 30 дней после подтверждения личности.</p></div>
+<h3>Что удаляется</h3><p>Данные аккаунта (адрес электронной почты, отображаемое имя, хеш пароля, привязка Google / Apple), сеансы, облачная библиотека (избранное, «Буду смотреть», просмотренное), прогресс просмотра серий и токены уведомлений удаляются безвозвратно.</p>
+<h3>Что сохраняется</h3><p>Анонимные журналы запросов, не связанные с аккаунтом (случайный идентификатор устройства, запрошенная страница, время ответа), хранятся не более 90 дней для анализа производительности и затем удаляются автоматически. Локальные данные на устройстве удаляются вместе с приложением.</p>
+<footer>This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
+</main></body></html>
